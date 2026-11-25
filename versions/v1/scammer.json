@@ -82,9 +82,9 @@
   {
     "uuid": "208e745c-6abd-4187-a36e-2c903bc478d3",
     "name": "Bonzenbaby",
-    "cause": "https://forum.griefergames.de/forum/thread/499523-bonzenbaby-scammt-um-24mio/",
-    "entryCreatedAt": "2026-10-14T21:37:12.167230209",
-    "entryUpdatedAt": "2026-10-14T21:37:12.167234789",
+    "cause": "https://beweise.community-radar.de/",
+    "entryCreatedAt": "2026-11-25T12:15:33.750662083",
+    "entryUpdatedAt": "2026-11-25T12:15:33.75068622",
     "expiryDays": 180
   },
   {
@@ -237,6 +237,14 @@
     "cause": "https://beweise.community-radar.de/",
     "entryCreatedAt": "2026-11-07T22:36:56.727405257",
     "entryUpdatedAt": "2026-11-07T22:36:56.727421017",
+    "expiryDays": 180
+  },
+  {
+    "uuid": "83ee7248-172e-4d30-8f01-f57e654f156e",
+    "name": "Yanesfsh",
+    "cause": "https://forum.griefergames.de/forum/thread/500971-yanesfsh-bj-scam-um-30m/",
+    "entryCreatedAt": "2026-11-25T12:20:26.660890376",
+    "entryUpdatedAt": "2026-11-25T12:20:26.660914182",
     "expiryDays": 180
   },
   {
