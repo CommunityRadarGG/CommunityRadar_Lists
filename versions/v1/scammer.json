@@ -8,14 +8,6 @@
     "expiryDays": 180
   },
   {
-    "uuid": "01f05437-7ca4-4ab5-9b58-8f833a68cda7",
-    "name": "Verokz",
-    "cause": "https://beweise.community-radar.de",
-    "entryCreatedAt": "2026-09-17T17:02:04.274522036",
-    "entryUpdatedAt": "2026-11-30T04:51:38.976731771",
-    "expiryDays": 90
-  },
-  {
     "uuid": "04cdb703-bf53-3331-8b88-9394db2ef3ea",
     "name": "!OxtailTax5472",
     "cause": "https://beweise.community-radar.de/",
