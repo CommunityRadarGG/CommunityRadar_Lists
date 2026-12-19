@@ -130,9 +130,9 @@
   {
     "uuid": "3fad4429-54c6-4d13-989e-a4e924878376",
     "name": "HuntikHD",
-    "cause": "https://forum.griefergames.de/forum/thread/500034-sheets-108-scammt-um-kleingeld/",
-    "entryCreatedAt": "2026-10-27T21:27:40.416424374",
-    "entryUpdatedAt": "2026-11-06T19:57:44.034270956",
+    "cause": "https://forum.griefergames.de/forum/thread/501107-huntikhd-scammt-und-rufmordet-um-800k-xd/",
+    "entryCreatedAt": "2026-12-19T01:20:44.127268677",
+    "entryUpdatedAt": "2026-12-19T01:20:44.127330101",
     "expiryDays": 180
   },
   {
@@ -149,6 +149,14 @@
     "cause": "https://beweise.community-radar.de",
     "entryCreatedAt": "2026-09-17T16:56:26.222652828",
     "entryUpdatedAt": "2026-09-17T16:56:26.222658765",
+    "expiryDays": 180
+  },
+  {
+    "uuid": "5943a491-00b8-470e-9b37-4b97f5bdc523",
+    "name": "k2pw",
+    "cause": "https://forum.griefergames.de/forum/thread/501396-warnung-vor-k2pw-fake-hauptgewinn-ticket-im-auktionshaus/",
+    "entryCreatedAt": "2026-12-19T01:19:44.912593245",
+    "entryUpdatedAt": "2026-12-19T01:19:44.912608989",
     "expiryDays": 180
   },
   {
@@ -173,6 +181,14 @@
     "cause": "https://beweise.community-radar.de/",
     "entryCreatedAt": "2026-09-02T17:57:48.29415666",
     "entryUpdatedAt": "2026-09-02T17:57:48.294169392",
+    "expiryDays": 180
+  },
+  {
+    "uuid": "5e0a88cd-d1e9-4c6c-b8e9-23d7ccb954bf",
+    "name": "Kaffetrinker18",
+    "cause": "https://forum.griefergames.de/forum/thread/501283-timgiohs-scammt-um-5-000-000-casino-runden-item/",
+    "entryCreatedAt": "2026-12-19T01:18:13.194890492",
+    "entryUpdatedAt": "2026-12-19T01:18:13.194904935",
     "expiryDays": 180
   },
   {
